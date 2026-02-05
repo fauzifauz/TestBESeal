@@ -1,0 +1,11 @@
+[90m= [39m[34;4mApp\Models\User[39;24m {#5912
+    [34mname[39m: "[32mUser Baru[39m",
+    [34memail[39m: "[32mbaru@example.com[39m",
+    #[33mpassword[39m: "[32m$2y$12$1pLjZ4RzkReoAa9.fpmnXuZTsvoewChQxV1Dhz7MIrRxZyR6J2xOO[39m",
+    [34mrole[39m: "[32memployee[39m",
+    [34mleave_quota[39m: [35m12[39m,
+    [34mupdated_at[39m: "[32m2026-02-05 08:02:40[39m",
+    [34mcreated_at[39m: "[32m2026-02-05 08:02:40[39m",
+    [34mid[39m: [35m3[39m,
+  }
+
